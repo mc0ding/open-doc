@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>웨이메이커 게임 기획 제안</title>
+<link rel="canonical" href="https://mc0ding.github.io/open-doc/rkm9yj8y/">
+<meta name="web-doc-project" content="waymaker_shop">
+<meta name="web-doc-date" content="2026-12-26">
+<meta name="web-doc-share" content="on">
+<meta name="robots" content="noindex">
+<style>:root{--bg:#f6f1e7;--card:#fffdf8;--fg:#1b2140;--dim:#5d6178;--co:#2338c4;--ma:#8a3d2b;--rule:#ddd3c1;--go:#b98a1d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16.5px/1.8 -apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+main{max-width:min(1120px,100%);margin:0 auto;padding:0 clamp(16px,4vw,36px) 90px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(28px,6vw,64px) 0}
+.hero img{width:100%;max-height:78vh;object-fit:cover;object-position:top;border-radius:18px;border:3px solid var(--fg)}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.25;margin:0 0 14px;letter-spacing:-.02em}h2{font-size:clamp(23px,4vw,31px);line-height:1.35;margin:72px 0 10px;letter-spacing:-.01em}h3{font-size:18px;margin:0 0 4px;color:var(--ma)}
+.lead{font-size:clamp(17px,2.4vw,20px)}.dim{color:var(--dim)}p{margin:8px 0 14px;max-width:46em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px}.card p{margin:4px 0 0}
+.phs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:26px 22px;margin:24px 0}
+.ph{margin:0;max-width:360px;width:100%;justify-self:center}.scr{position:relative;aspect-ratio:9/17;border:8px solid #14182e;border-radius:30px;overflow:hidden;background:#14182e}
+.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.hud{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;gap:6px;font-size:12px;font-weight:700}.hud span{background:rgba(20,24,46,.86);color:#fff;border-radius:8px;padding:3px 9px}
+.dlg{position:absolute;left:10px;right:10px;bottom:10px;background:#fffdf8;border:3px solid #14182e;border-radius:14px;padding:10px 13px 11px;font-size:14px;line-height:1.5}.dlg b{color:var(--co);font-size:13px}.dlg p{margin:1px 0 7px}
+.op{display:block;padding:3px 8px;border-radius:7px;font-size:13.5px}.op.on{background:var(--co);color:#fff;font-weight:700}
+figcaption{font-size:14.5px;color:var(--dim);padding:10px 4px 0;line-height:1.6}
+.flow{display:grid;gap:0;margin:20px 0;max-width:760px}.flow div{background:var(--card);border:1px solid var(--rule);border-left:6px solid var(--co);border-radius:10px;padding:12px 16px}.flow i{font-style:normal;text-align:center;color:var(--co);line-height:1.5}
+.flow b{color:var(--ma);margin-right:8px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:16px 0;background:var(--card)}th,td{border-bottom:1px solid var(--rule);padding:11px 13px;text-align:left;vertical-align:top}th{color:var(--co);font-size:14.5px}
+.play{background:#14182e;color:#fff;border-radius:20px;padding:clamp(16px,3vw,28px);margin:22px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:22px}
+.play img{width:100%;max-height:420px;object-fit:cover;object-position:top;border-radius:12px}.st{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;font-weight:700}.bar{height:12px;background:#333a63;border-radius:6px;overflow:hidden;margin:6px 0 12px}.bar i{display:block;height:100%;width:0;background:#f0b93a;transition:width .35s}
+#say{min-height:5.4em;background:#fffdf8;color:var(--fg);border-radius:12px;padding:12px 15px;margin:0 0 12px;max-width:none}
+.bt{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bt button{font:600 15px/1.4 inherit;font-family:inherit;padding:12px 8px;border-radius:10px;border:2px solid #6f80ff;background:#2338c4;color:#fff;cursor:pointer}.bt button:disabled{opacity:.35;cursor:default}
+.alb{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:12px;margin:20px 0}.alb div{border-radius:12px;padding:16px 14px;min-height:132px;background:#14182e;color:#c9cff0;font-size:14px;line-height:1.55}.alb b{display:block;color:#fff;font-size:15px;margin-bottom:5px}.alb .op2{background:var(--co);color:#fff}.alb .gold{background:linear-gradient(150deg,#b98a1d,#7c5a0c);color:#fff}
+ol.q li{margin:0 0 12px;padding-left:4px}</style></head><body>
+<!-- 공유 머리줄: github.io 에서만 보인다. 그대로 둔다 -->
+<style>.wd-bar{position:sticky;top:0;z-index:50;display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:8px clamp(10px,3vw,20px);background:rgba(11,13,30,.86);backdrop-filter:blur(6px);border-bottom:1px solid rgba(154,218,255,.18)}.wd-bar button{font:600 14px -apple-system,"Apple SD Gothic Neo",sans-serif;color:#0b0d1e;background:#9adaff;border:0;border-radius:8px;padding:7px 14px;cursor:pointer}.wd-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#222;color:#fff;padding:8px 14px;border-radius:8px;font:14px sans-serif;opacity:0;transition:opacity .2s;pointer-events:none;z-index:60}.wd-toast.on{opacity:1}</style>
+<div class="wd-bar"><button type="button" id="wd-share">공유</button></div><div class="wd-toast" id="wd-toast">주소를 복사했습니다</div>
+<script>(function(){if(!/github\.io$/.test(location.hostname)){var x=document.querySelector('.wd-bar');if(x)x.style.display='none';return}var b=document.getElementById('wd-share'),t=document.getElementById('wd-toast');var c=document.querySelector('link[rel=canonical]');var u=c?c.href:location.href;function done(){t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1600)}b.onclick=function(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(u).then(done,fb)}else fb();function fb(){var a=document.createElement('textarea');a.value=u;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}}})();</script>
+<main>
+<section class="hero"><div><p class="dim">게임 기획 제안 · 2026년 12월</p><h1>웨이메이커를<br>게임으로 만들면</h1>
+<p class="lead">작은 편집샵의 사장이 되어 <b>1년을 살아 보는</b> 휴대폰 게임입니다. 돈을 얼마나 벌었는지가 아니라, <b>1년 뒤 사람들이 이 가게를 뭐라고 부르는지</b>로 결말이 달라집니다.</p>
+<p class="dim">그림은 분위기를 보여 드리려고 만든 시안입니다. 정해진 것은 없고, 대표님 의견으로 바꿔 갑니다.</p></div><img src="img/01_title.jpg" alt="이른 봄 아침, 가게 문을 여는 사장"></section>
+
+<h2>왜 만들고 싶은가</h2>
+<div class="grid"><div class="card"><h3>돈보다 가게의 색</h3><p>얼마나 벌었는지를 겨루지 않습니다. 자기 색을 지키며 가게를 꾸려 가는 사장의 고민이 게임의 중심입니다.</p></div>
+<div class="card"><h3>실제 가게가 있습니다</h3><p>게임에서 본 파란 상판과 엽서대, 모자와 가방이 실제 매장과 사이트에 그대로 있습니다. 아는 분은 "어, 똑같네" 하고, 모르던 분은 가게가 궁금해집니다.</p></div>
+<div class="card"><h3>광고가 아니라 작품으로</h3><p>광고를 덕지덕지 붙인 무료 게임이 아니라, 값을 내고 사서 끝까지 해 보는 짧고 단단한 게임으로 만들고 싶습니다.</p></div></div>
+
+<h2>어떤 게임인가</h2>
+<p>글을 읽고, 고르고, 그 결과를 겪는 게임입니다. 빠른 손놀림은 필요 없습니다. 세 가지를 참고했습니다.</p>
+<div class="grid"><div class="card"><h3>환세취호전</h3><p>1990년대 PC 게임입니다. 굵은 선의 그림과 엉뚱한 대사, 서로 한 번씩 번갈아 움직이는 방식이 매력입니다. <b>그림과 웃음</b>을 배웁니다.</p></div>
+<div class="card"><h3>프린세스 메이커</h3><p>딸을 키우는 게임입니다. 어떻게 키웠느냐에 따라 결말이 수십 가지로 갈려 몇 번씩 다시 하게 됩니다. <b>여러 결말</b>을 배웁니다.</p></div>
+<div class="card"><h3>소나이 더 게임</h3><p>삼성동 편집샵 소나이의 사장님이 이달에 직접 만들어 공개한 게임입니다. <b>실제 가게가 게임이 될 수 있다</b>는 것을 보여 준 사례입니다.</p></div></div>
+
+<h2>화면으로 보는 1년</h2>
+<p>봄에 문을 열고, 물건을 만들고, 사람을 만나고, 겨울에 결말을 봅니다. 한 번 하는 데 두세 시간을 생각하고 있습니다.</p>
+<div class="phs">
+<figure class="ph"><div class="scr"><img src="img/02_shop.jpg" alt="<b>손님.</b> 먼저 물어봐야 맞는 물건이 보입니다. 비싼 것을 권한다고 이기는 게 아닙니다." loading="lazy"><div class="hud"><span>봄 · 3월</span><span>손님 응대</span></div><div class="dlg"><b>망설이는 손님</b><p>친구 선물인데요… 한 시간 뒤에 만나요.</p><span class="op on">▶ 어떤 친구예요?</span><span class="op">가방을 보여 준다</span><span class="op">조금 기다린다</span></div></div><figcaption><b>손님.</b> 먼저 물어봐야 맞는 물건이 보입니다. 비싼 것을 권한다고 이기는 게 아닙니다.</figcaption></figure>
+<figure class="ph"><div class="scr"><img src="img/03_factory.jpg" alt="<b>공장.</b> 적은 수량은 늘 뒤로 밀립니다. 직접 찾아가야 물건이 나옵니다." loading="lazy"><div class="hud"><span>여름 · 6월</span><span>공장 방문</span></div><div class="dlg"><b>공장 사장님</b><p>어, 왔어? 잠깐만. 이 판만.</p><span class="op on">▶ 옆에 앉는다</span><span class="op">가방은요?</span><span class="op">간식을 내민다</span></div></div><figcaption><b>공장.</b> 적은 수량은 늘 뒤로 밀립니다. 직접 찾아가야 물건이 나옵니다.</figcaption></figure>
+<figure class="ph"><div class="scr"><img src="img/05_order.jpg" alt="<b>단체 주문.</b> 이번 달 월세가 걸린 돈입니다. 받을지, 거절할지, 다른 길을 찾을지 고릅니다." loading="lazy"><div class="hud"><span>가을 · 9월</span><span>단체 주문</span></div><div class="dlg"><b>행사 담당자</b><p>200장이요! 근데 예산이 좀…</p><span class="op on">▶ 예산에 맞춘다</span><span class="op">왜 필요한지 묻는다</span><span class="op">정중히 거절한다</span></div></div><figcaption><b>단체 주문.</b> 이번 달 월세가 걸린 돈입니다. 받을지, 거절할지, 다른 길을 찾을지 고릅니다.</figcaption></figure>
+<figure class="ph"><div class="scr"><img src="img/06_trip.jpg" alt="<b>출장.</b> 물건만 사러 가지 않습니다. 다른 사장은 어떻게 버티는지 듣고 옵니다." loading="lazy"><div class="hud"><span>가을 · 10월</span><span>오키나와 출장</span></div><div class="dlg"><b>가게 주인 부부</b><p>우린 우리가 입는 옷만 팔아요.</p><span class="op on">▶ 얼마나 하셨어요?</span><span class="op">물건을 살펴본다</span></div></div><figcaption><b>출장.</b> 물건만 사러 가지 않습니다. 다른 사장은 어떻게 버티는지 듣고 옵니다.</figcaption></figure>
+<figure class="ph"><div class="scr"><img src="img/07_suit.jpg" alt="<b>수트.</b> 1년의 마지막 시험입니다. 그동안 만든 셔츠, 사귄 공장, 배운 눈이 이 한 벌에 모입니다." loading="lazy"><div class="hud"><span>겨울 · 12월</span><span>수트 한 벌</span></div><div class="dlg"><b>예비 신랑</b><p>90은 작고 95는 큰데… 될까요?</p><span class="op on">▶ 소매를 손본다</span><span class="op">단추를 고른다</span><span class="op">셔츠를 맞춘다</span></div></div><figcaption><b>수트.</b> 1년의 마지막 시험입니다. 그동안 만든 셔츠, 사귄 공장, 배운 눈이 이 한 벌에 모입니다.</figcaption></figure>
+<figure class="ph"><div class="scr"><img src="img/09_shop_end.jpg" alt="<b>결말.</b> 1년 동안 고른 것들이 가게의 이름이 되어 돌아옵니다." loading="lazy"><div class="hud"><span>다시 겨울</span><span>결말</span></div><div class="dlg"><b>단골손님</b><p>아직 거기 있더라. 그 사장님 가게.</p><span class="op on">▶ 앨범에 담기</span></div></div><figcaption><b>결말.</b> 1년 동안 고른 것들이 가게의 이름이 되어 돌아옵니다.</figcaption></figure>
+</div>
+
+<h2>직접 눌러 보세요: 가방 30개</h2>
+<p>서로 한 번씩 번갈아 움직이는 방식을 '턴제'라고 합니다. 싸우는 대신, 여기서는 <b>해가 지기 전에 가방 30개를 받아 오는 것</b>이 목표입니다. 여섯 번 고를 수 있습니다.</p>
+<div class="play"><img src="img/04_wait.jpg" alt="밤의 공장에서 사장 옆에 앉아 실밥을 따는 주인공"><div><div class="st"><span>완성 <span id="n">0</span> / 30개</span><span>남은 차례 <span id="t">6</span></span><span>사장님 기분 <span id="m">보통</span></span></div><div class="bar"><i id="b"></i></div><p id="say" aria-live="polite">가방은 하나도 안 돼 있습니다. 사장님이 머리를 긁적입니다. "아이고, 지금 막 하려고 했는데."</p><div class="bt" id="bt"><button data-a="sit">옆에 앉아 있는다</button><button data-a="help">실밥 따며 돕는다</button><button data-a="snack">간식을 꺼낸다</button><button data-a="push">재촉한다</button></div></div></div>
+<p class="dim">실제 게임에서는 이날의 관계가 남아서, 겨울에 급한 일이 생겼을 때 돌아옵니다.</p>
+
+<h2>선택은 나중에 돌아옵니다</h2>
+<p>고를 때는 작은 일처럼 보이지만 몇 달 뒤 다른 모습으로 돌아옵니다. 예를 들면 이런 흐름입니다.</p>
+<div class="flow"><div><b>봄</b>급한 선물을 찾는 손님에게 사연을 묻고 엽서를 골라 준다</div><i>↓</i><div><b>여름</b>공장에서 밤늦게까지 사장님 옆을 지킨다</div><i>↓</i><div><b>가을</b>단체 주문을 그대로 받지 않고, 같은 예산으로 좋은 손수건을 제안한다</div><i>↓</i><div><b>겨울</b>봄의 그 손님이 결혼 수트를 부탁하러 온다. 공장 사장님은 이번엔 먼저 소매를 고쳐 놓았다</div><i>↓</i><div><b>결말</b>"그 사장님 가게"</div></div>
+<p>반대로, 매번 그럴듯한 선택만 했는데 돌아보니 가게 색이 사라져 있는 길도 있습니다. 월세 때문에 한 번 받은 단체 주문이 두 번, 세 번이 되고, 공장이 그 일로 차서 내 물건이 안 나오는 식입니다.</p>
+
+<h2>웨이메이커가 이렇게 들어갑니다</h2>
+<div class="tw"><table><tr><th>실제 웨이메이커</th><th>게임에서</th></tr>
+<tr><td>붉은 원목 선반, 파란 상판, 아치 문의 남색 커튼, 유리블록 창</td><td>주인공 가게의 모습</td></tr>
+<tr><td>캔버스 토트, 닻 모자, 파란 유리 머그, 후디, 코치 재킷</td><td>만들고 진열하는 물건. 실제 상품과 이어 둘 수 있습니다</td></tr>
+<tr><td>엽서와 노트</td><td>급한 선물 손님 이야기, 지류로 커지는 길</td></tr>
+<tr><td>오버핏 수트 재킷과 팬츠, 준비 중인 맞춤 느낌의 수트</td><td>1년의 마지막 장면</td></tr>
+<tr><td>신학대 북카페에 낸 2호점</td><td>가게를 어디로 넓힐지 고르는 갈림길</td></tr>
+<tr><td>좋은 조건의 계약을 거절하신 일(국민일보 인터뷰)</td><td>가장 어려운 선택 장면. 쓰는 것은 대표님이 괜찮으실 때만</td></tr></table></div>
+<p>크리스천 굿즈 이야기도 자연스럽게 들어갑니다. 설명하거나 가르치기보다, 물건과 손님의 사연으로 보여 주려고 합니다.</p>
+
+<h2>결말은 스무 개 남짓</h2>
+<p><b>무엇으로</b> 남았는지(모자, 양말, 후디, 가방, 수트, 지류, 그릇과 생활용품, 편집샵)와 <b>어떻게</b> 남았는지(이름을 지키며 크게, 작고 고급스럽게, 크지만 이름을 잃고, 이도 저도 아니게)가 만나 결말이 됩니다. 한 번 끝내면 나머지는 그림자로 보여서 다시 해 보고 싶어집니다.</p>
+<div class="alb"><div class="op2"><b>모자 하나로 유명한 집</b>"모자는 거기 가야지."</div><div class="op2"><b>수트 맞추러 오는 집</b>"아들 결혼할 때도 갈게요."</div><div class="op2"><b>필사노트로 전국에</b>"이거 다있소에서 봤어요!"</div><div class="op2"><b>이름을 지킨 큰 브랜드</b>"그 브랜드, 시작이 작은 가게래."</div><div><b>? ? ?</b>"간판이 또 바뀌었네."</div><div><b>? ? ?</b>"제일 싼 걸로 주세요."</div><div><b>? ? ?</b>"찾으시는 거 있으세요?"</div><div class="gold"><b>? ? ?</b>"아직 거기 있더라."</div></div>
+<div class="phs" style="grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))"><figure class="ph"><div class="scr"><img src="img/08_big.jpg" alt="크게 성공한 결말 가운데 하나. 화려하고 축하도 받지만, 새 직원은 사장을 알아보지 못합니다." loading="lazy"><div class="hud"><span>몇 년 뒤</span><span>결말</span></div><div class="dlg"><b>새로 온 직원</b><p>어서 오세요. 찾으시는 거 있으세요?</p><span class="op on">▶ …아뇨, 구경 좀 할게요</span></div></div><figcaption>크게 성공한 결말 가운데 하나. 화려하고 축하도 받지만, 새 직원은 사장을 알아보지 못합니다.</figcaption></figure><div style="align-self:center"><h3>커지는 것도 좋은 결말입니다</h3><p>"작은 가게가 옳다"고 가르치는 게임이 아닙니다. 이름과 뜻을 지키며 크게 자라 좋은 영향을 주는 길도 자랑스러운 결말로 둡니다. 다만 <b>무엇을 지키고 무엇을 내줬는지</b>는 끝에서 보여 줍니다.</p><p>참고한 실제 이야기도 있습니다. 매장 낼 돈이 없어 양말 자판기로 시작한 브랜드, 다이소에 납품하며 크게 자란 노트 회사처럼, 있었던 일에서 길을 만듭니다. '다있소' 같은 이름은 웃자고 붙인 가짜 이름입니다.</p></div></div>
+
+<h2>어떻게 내놓을까</h2>
+<div class="grid"><div class="card"><h3>휴대폰 게임</h3><p>세로 화면으로, 한 손으로 합니다.</p></div><div class="card"><h3>한 번 사면 끝</h3><p>5천 원에서 1만 원 사이를 생각합니다. 광고와 추가 결제는 넣지 않습니다.</p></div><div class="card"><h3>사이트와 나란히</h3><p>웨이메이커 사이트에서 게임을 만나고, 게임에서 본 물건을 사이트에서 만납니다.</p></div></div>
+
+<h2>만드는 순서</h2>
+<div class="flow"><div><b>1</b>이 문서로 방향과 그림 느낌을 맞춥니다</div><i>↓</i><div><b>2</b>가방 30개 장면 하나를 실제로 움직이게 만들어 봅니다</div><i>↓</i><div><b>3</b>재미있으면 한 가지 길을 처음부터 결말까지 만듭니다</div><i>↓</i><div><b>4</b>나머지 길과 결말을 늘립니다</div></div>
+
+<h2>대표님께 여쭙고 싶은 것</h2>
+<ol class="q"><li><b>그림</b>은 이 느낌이 웨이메이커와 어울리나요? 선, 색, 사람 모습에서 바꾸고 싶은 곳이 있으신가요?</li>
+<li><b>주인공</b>은 지금 가상의 인물입니다. 대표님을 닮게 할까요, 이대로 둘까요?</li>
+<li><b>가게 이름과 상품</b>을 실제 그대로 써도 될까요? 빼야 할 것이 있나요?</li>
+<li><b>겪으신 일</b> 중에 꼭 넣고 싶은 장면이 있으신가요? 공장, 손님, 단체 주문, 무엇이든 좋습니다.</li></ol>
+</main>
+<script>(function(){var n=0,t=6,m=1,sn=false,turn=0;var $=function(i){return document.getElementById(i)};
+var say={sit:'말없이 옆에 앉았습니다. 사장님이 힐끗 보더니 재봉틀을 돌립니다.',help:'실밥을 따 드렸습니다. "어, 손 빠르네?"',snack:'붕어빵을 꺼냈습니다. "…팥이야, 슈크림이야?" 표정이 풀립니다.',push:'"사장님, 오늘까지잖아요." 재봉틀 소리가 커졌습니다. 표정도 굳었습니다.'};
+var ev={2:' 그때 큰 거래처 전화가 와서 손이 잠깐 멈췄습니다.',4:' "밥은 먹고 해야지." 잠깐 쉬었습니다.'},pen={2:2,4:1};
+function draw(){$('n').textContent=n;$('t').textContent=t;$('m').textContent=m<0?'나쁨':m<3?'보통':'좋음';$('b').style.width=(n/30*100)+'%'}
+function end(){var s;if(n>=30)s=m>=3?'30개를 다 받았습니다. 나가는데 사장님이 부릅니다. "다음 건 언제야? 미리 말해."':'30개를 다 받았습니다. 그런데 사장님이 인사를 안 받으십니다. 다음 전화는 받으실까요?';else if(n>=18)s=n+'개를 들고 나왔습니다. '+(m>=3?'"나머지는 내일 내가 갖다줄게." 이번엔 믿어도 될 것 같습니다.':'나머지는 언제 될지 모릅니다.');else s=n+'개뿐입니다. "내일 다시 와." 손님에게 뭐라고 말해야 할까요?';$('say').textContent=s;$('bt').innerHTML='<button data-a="re" style="grid-column:1/-1">다시 해 보기</button>'}
+var first=$('bt').innerHTML,intro=$('say').textContent;
+$('bt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;var a=b.dataset.a;if(a==='re'){n=0;t=6;m=1;sn=false;turn=0;$('bt').innerHTML=first;$('say').textContent=intro;draw();return}
+turn++;t--;m+={sit:1,help:1,snack:3,push:-2}[a];var g={sit:3,help:4,snack:1,push:7}[a]+(m>=3?2:0);if(m<0)g=1;g=Math.max(0,g-(pen[turn]||0));n=Math.min(30,n+g);
+$('say').textContent=(m<0?'사장님이 재봉틀을 껐다 켰다 합니다. "자꾸 그러면 내일 와."':say[a])+(ev[turn]||'')+' (+'+g+'개)';if(a==='snack'){b.disabled=true}draw();if(t===0||n>=30)setTimeout(end,1500),[].forEach.call($('bt').children,function(x){x.disabled=true})});draw()})();</script></body></html>
